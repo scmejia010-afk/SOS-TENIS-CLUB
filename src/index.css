@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-yellow: #ccff00;
+  --color-neon-hover: #b3e600;
+  --color-dark-bg: #121212;
+  --color-dark-surface: #1e1e1e;
+  --color-dark-border: #333333;
+}
+
+:root {
+  color-scheme: dark;
+  --background: var(--color-dark-bg);
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
